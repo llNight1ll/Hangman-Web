@@ -1,0 +1,42 @@
+body {
+  text-align: center;
+  background-size: cover;
+  background-image: url("../../public/background\ light.jpg");
+  margin: 0;
+}
+
+.main-title {
+  font-size: 1000%; /* Utilisation d'une unité relative */
+  margin: 0em;
+}
+
+.play-button {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 20vw; /* 40% de la largeur de la fenêtre */
+  height: 10vh; /* 10% de la hauteur de la fenêtre */
+  margin: 0em; /* Ajoutez la marge souhaitée */
+}
+
+
+.rules-button {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 20vw; /* 40% de la largeur de la fenêtre */
+  height: 10vh; /* 10% de la hauteur de la fenêtre */
+}
+
+.logo {
+  position: absolute;
+  top: 75%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 20%; /* 80% de la largeur de la fenêtre */
+  height: 40%; /* 70% de la hauteur de la fenêtre */
+  margin: 0;
+}
+

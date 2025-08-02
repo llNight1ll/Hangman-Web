@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hangman</title>
+    <link rel="stylesheet" type="text/css" href="../css/stick.css" />
+    <link rel="icon" href="../../public/529212.png" />
+  </head>
+  <style>  
+    body {
+     background-image: url({{.PathToImage}});
+      display: flex;
+    }
+  </style>
+  <body>
+    <a href="http://127.0.0.1:3000/">
+      <button class="play-button">MENU</button>
+    </a>
+
+    <!--  <H1 style="color: black; margin-left: 400px; font-size: 50px;"><p>{{.WordToFind}}</p></H1>   -->
+    <div class="conteneur">
+      <div class="texte-sur-image">
+        <h1 class="utiliser">
+          <p>Attempts: {{.Attempts}}</p>
+          <p>Lettres utilisées : {{.ListLetterUsed2}}</p>
+        </h1>
+        <h1 class="logo">
+          <p>{{.WordState}}</p>
+        </h1>
+        <h1 class="pseudo">
+          <p>Pseudo: {{.Pseudo}}</p>
+        </h1>
+
+        <form action="http://127.0.0.1:3000/play" method="post">
+          <label for="characterInput">Enter a character:</label>
+          <input
+            type="text"
+            id="characterInput"
+            name="character"
+            maxlength="1"
+            required
+          />
+          <input type="submit" value="Submit" />
+
+        </form>
+      </div>
+
+      {{ if eq .Attempts 0}}
+      <div class="hangman">
+        <div class="part gallows"></div>
+        <div class="part beam"></div>
+        <div class="part angle"></div>
+        <div class="part rope"></div>
+        <div class="part head"></div>
+        <div class="part body"></div>
+        <div class="part left-arm"></div>
+        <div class="part right-arm"></div>
+        <div class="part left-leg"></div>
+        <div class="part right-leg"></div>
+      </div>
+      {{ else if eq .Attempts 1}}
+      <div class="hangman">
+        <div class="part gallows"></div>
+        <div class="part beam"></div>
+        <div class="part angle"></div>
+        <div class="part rope"></div>
+        <div class="part head"></div>
+        <div class="part body"></div>
+        <div class="part left-arm"></div>
+        <div class="part right-arm"></div>
+        <div class="part left-leg"></div>
+      </div>
+
+      {{ else if eq .Attempts 2}}
+      <div class="hangman">
+        <div class="part gallows"></div>
+        <div class="part beam"></div>
+        <div class="part angle"></div>
+        <div class="part rope"></div>
+        <div class="part head"></div>
+        <div class="part body"></div>
+        <div class="part left-arm"></div>
+        <div class="part right-arm"></div>
+      </div>
+
+      {{ else if eq .Attempts 3}}
+
+      <div class="hangman">
+        <div class="part gallows"></div>
+        <div class="part beam"></div>
+        <div class="part angle"></div>
+        <div class="part rope"></div>
+        <div class="part head"></div>
+        <div class="part body"></div>
+        <div class="part left-arm"></div>
+      </div>
+
+      {{ else if eq .Attempts 4}}
+      <div class="hangman">
+        <div class="part gallows"></div>
+        <div class="part beam"></div>
+        <div class="part angle"></div>
+        <div class="part rope"></div>
+        <div class="part head"></div>
+        <div class="part body"></div>
+      </div>
+
+      {{ else if eq .Attempts 5}}
+      <div class="hangman">
+        <div class="part gallows"></div>
+        <div class="part beam"></div>
+        <div class="part angle"></div>
+        <div class="part rope"></div>
+        <div class="part head"></div>
+      </div>
+
+      {{ else if eq .Attempts 6}}
+      <div class="hangman">
+        <div class="part gallows"></div>
+        <div class="part beam"></div>
+        <div class="part angle"></div>
+        <div class="part rope"></div>
+      </div>
+
+      {{ else if eq .Attempts 7}}
+      <div class="hangman">
+        <div class="part gallows"></div>
+        <div class="part beam"></div>
+        <div class="part angle"></div>
+      </div>
+
+      {{ else if eq .Attempts 8}}
+
+      <div class="hangman">
+        <div class="part gallows"></div>
+        <div class="part beam"></div>
+      </div>
+
+      {{ else if eq .Attempts 9}}
+
+      <div class="hangman">
+        <div class="part gallows"></div>
+      </div>
+
+      {{ end }}
+    </div>
+  </body>
+</html>

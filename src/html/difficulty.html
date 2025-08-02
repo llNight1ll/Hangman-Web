@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hangman</title>
+    <link rel="stylesheet" type="text/css" href="../css/difficulty.css" />
+    <link rel="icon" href="../../public/529212.png" />
+  </head>
+  <style>
+    body {
+      background-image: url(../../public/nocorde.png);
+    }
+  </style>
+  <body>
+    <div class="all">
+      <br />
+      <h1 class="Select">Select Difficulty</h1>
+      <div class="container">
+        <!-- Formulaire pour la difficulté "easy" -->
+        <form action="/difficulty" method="post">
+          <input type="hidden" name="difficulty" value="easy" />
+          <button class="easy" type="submit">Easy</button>
+        </form>
+
+        <!-- Formulaire pour la difficulté "medium" -->
+        <form action="/difficulty" method="post">
+          <input type="hidden" name="difficulty" value="medium" />
+          <button class="medium" type="submit">Medium</button>
+        </form>
+
+        <!-- Formulaire pour la difficulté "hard" -->
+        <form action="/difficulty" method="post">
+          <input type="hidden" name="difficulty" value="hard" />
+          <button class="hard" type="submit">Hard</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

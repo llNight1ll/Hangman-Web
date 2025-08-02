@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hangman</title>
+    <link rel="stylesheet" type="text/css" href="../css/skin.css" />
+    <link rel="icon" href="../../public/529212.png" />
+  </head>
+  <style>
+    body {
+      background-image: url("../../public/nocorde.png");
+    }
+
+  </style>
+  <body>
+    <h1>Select Skin</h1>
+
+    <!-- Formulaire pour le skin "default" -->
+    <form action="/skin" method="post">
+      <input type="hidden" name="skin" value="default" />
+      <button type="submit" class="Default">
+        <img
+          src="../../public/Capture_d_ecran_2024-01-30_235432-removebg-preview.png"
+          class="Default-Image"
+        />
+      </button>
+    </form>
+
+    <!-- Formulaire pour le skin "duckskin" -->
+    <form action="/skin" method="post">
+      <input type="hidden" name="skin" value="duckskin" />
+      <button type="submit" class="Duck">
+        <img src="../../public/skin.png" class="Duck-Image" />
+      </button>
+    </form>
+  </body>
+</html>

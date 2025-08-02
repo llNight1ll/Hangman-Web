@@ -1,0 +1,55 @@
+body {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+h1 {
+  text-align: center; /* Ajouté pour centrer le titre */
+  margin-bottom: 35%;
+  margin-left: 20%;
+}
+
+.Duck,
+.Default {
+  background: none;
+  border: none;
+  pointer-events: none; /* Ajouté */
+}
+
+.Duck-Image,
+.Default-Image {
+  pointer-events: auto; /* Ajouté */
+}
+
+.Duck-Image {
+  margin-left: -700%; /* Utilise margin-left pour déplacer l'image du canard vers la gauche */
+  width: 175%;
+  height: 175%;
+  cursor: pointer;
+}
+
+.Default-Image {
+  position: relative; /* Ajouté */
+  margin-left: 125%; /* Utilise margin-left pour déplacer l'image par défaut vers la droite */
+  cursor: pointer;
+}
+
+.Default-Image::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -10px; /* Ajustez cette valeur pour changer la taille de la hitbox à gauche */
+  width: 10px; /* Ajustez cette valeur pour changer la taille de la hitbox à gauche */
+  pointer-events: auto; /* Ajouté */
+}
+
+/* Ajouté pour centrer le texte sous les images */
+form {
+  text-align: center;
+}

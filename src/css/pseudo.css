@@ -1,0 +1,30 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-image: url("../../public/nocorde.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+  
+  form {
+    text-align: center;
+    border: 3px solid black;
+    margin-top: auto;
+    margin-bottom: auto;
+    padding: 5%;
+    background-image: url("../../public/background\ light.jpg");
+  }
+  
+  label {
+    display: block;
+    margin-top: auto;
+  }
+  
+  input {
+    margin-bottom: 15px;
+    margin-top: auto;
+  }

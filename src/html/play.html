@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hangman Game</title>
+    <link rel="stylesheet" type="text/css" href="../css/play.css" />
+  </head>
+  <style>
+    body {
+      background-image: url({{.PathToImage}});
+    }
+  </style>
+  <body>
+    <!--  <H1 style="color: black; margin-left: 400px; font-size: 50px;"><p>{{.WordToFind}}</p></H1>   -->
+    <div class="conteneur">
+      <div class="texte-sur-image">
+        <h1>
+          <p class ="Attempts">
+            Attempts: {{.Attempts}} 
+          </p>
+          <p class="utiliser">
+            Lettres utilisées: {{.ListLetterUsed2}}
+          </p>
+        </h1>
+        <h1 class="logo">
+          <p>{{.WordState}}</p>
+        </h1>
+        <h1 class="pseudo">
+          <p>Pseudo: {{.Pseudo}}</p>
+        </h1>
+        <a href="http://127.0.0.1:3000/">
+          <button class="play-button">MENU</button>
+        </a>
+
+        <form action="http://127.0.0.1:3000/play" method="post">
+          <label for="characterInput">Enter a character:</label>
+          <input
+            type="text"
+            id="characterInput"
+            name="character"
+            maxlength="1"
+            required
+          />
+          <input type="submit" value="Submit" />
+
+          <!--  <label for="nom">Nom:</label><br>
+    <input type="text" id="nom" name="nom" required><br>
+    <input type="submit" value="Soumettre"> -->
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+body {
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+
+  .utiliser {
+    margin-top: 25%;
+    margin-left: 50% ;
+  }

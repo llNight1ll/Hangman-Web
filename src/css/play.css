@@ -1,0 +1,47 @@
+body {
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.conteneur {
+  position: relative;
+  margin-top: 20%;
+}
+
+.play-button {
+    background-color: rgba(255, 255, 255, 0);
+    color: rgb(255, 125, 32);
+    font-size: xx-large;
+    font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+    border-color:  rgb(255, 125, 32);
+    cursor: pointer;
+    margin-left: 0%;
+    margin-top: 0%;
+}
+
+.utiliser {
+  color: rgb(0, 0, 0);
+  font-size: 90%;
+}
+
+.Attempts {
+  color: rgb(0, 0, 0);
+  font-size: 90%;
+}
+
+.logo {
+  color: rgb(0, 0, 0);
+  font-size: 150%;
+}
+
+.pseudo {
+  color: rgb(0, 0, 0);
+  margin-right: 40%;
+  font-size: 130%;
+}
+
+.texte-sur-image {
+  position: absolute;
+  color: black;
+}

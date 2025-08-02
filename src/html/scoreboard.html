@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hangman</title>
+    <link rel="stylesheet" href="../css/scoreboard.css" />
+    <link rel="icon" href="../../public/529212.png" />
+  </head>
+  <body>
+    <h2>Tableau des scores animé</h2>
+    <table class="animated-table">
+      <tr>
+        <th>nom</th>
+        <th>Score</th>
+      </tr>
+      {{ range .Scoreboard }}
+      <tr>
+        <td>{{ .Pseudo }}</td>
+        <td>{{ .Score }}</td>
+      </tr>
+      {{ end }}
+    </table>
+
+    <a href="http://127.0.0.1:3000/">
+      <button class="play-button">MENU</button>
+    </a>
+  </body>
+</html>
